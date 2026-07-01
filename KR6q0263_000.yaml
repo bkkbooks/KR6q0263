@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0263/c/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 古尊宿語錄
+  edition:
+    short: c
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/C/C077/C077n1710.xml
+    old_id: C077n1710
+hash: sha256:f45f86931d34be65e9e646976818d7dcbf39e4977661eb8709dcd9ca68724422
